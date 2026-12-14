@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://developertl-tl.github.io/app-vendor-selection-notes/sitemap.xml
